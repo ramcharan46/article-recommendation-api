@@ -1,4 +1,4 @@
-# Article Recommendation API
+# Article Recommendation API — PRO-C142
 
 Serves articles, collects like or dislike feedback, and produces popularity and content-based recommendations. The content model uses bag-of-words features and cosine similarity.
 
